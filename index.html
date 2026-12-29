@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uyku Pusulası — Gizlilik Politikası ve KVKK Aydınlatma Metni</title>
+<meta name="description" content="Uyku Pusulası gizlilik politikası ve KVKK aydınlatma metni.">
+<style>
+:root { --ink:#1f2933; --muted:#52606d; --line:#d9e2ec; --bg:#f7f9fb; --card:#ffffff; --accent:#2f5d62; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+main { max-width:860px; margin:0 auto; padding:32px 18px 56px; }
+article { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px clamp(18px,5vw,44px); }
+h1 { font-size:clamp(1.5rem,4vw,2rem); line-height:1.25; margin:0 0 .6em; color:var(--accent); }
+h2 { font-size:1.2rem; line-height:1.35; margin:1.8em 0 .5em; padding-top:.7em; border-top:1px solid var(--line); }
+h2:first-of-type { border-top:0; }
+p { margin:.7em 0; }
+ul,ol { padding-left:1.35em; margin:.6em 0; }
+li { margin:.3em 0; }
+a { color:var(--accent); text-underline-offset:3px; }
+table { width:100%; border-collapse:collapse; margin:1em 0; font-size:.95rem; }
+th,td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+th { background:var(--bg); }
+code { background:var(--bg); border:1px solid var(--line); border-radius:4px; padding:1px 4px; font-size:.9em; }
+strong { font-weight:650; }
+@media (max-width:560px) { table { display:block; overflow-x:auto; } body { font-size:16px; } article { border-radius:10px; } }
+@media print { body { background:#fff; } main { padding:0; } article { border:0; padding:0; } }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Uyku Pusulası — Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+<p>Son güncelleme: 2026-12-29
+Yürürlük tarihi: 29 Aralık 2026</p>
+<h2>1. Veri sorumlusu</h2>
+<ul>
+<li>Uygulama sahibi (veri sorumlusu): Hasancan Sözkan</li>
+<li>Adres: Maltepe, İstanbul</li>
+<li>İletişim: <a href="mailto:sozkanhasancan@gmail.com">sozkanhasancan@gmail.com</a></li>
+<li>Bu politikayla ilgili sorularınız için yukarıdaki e-posta adresini kullanabilirsiniz.</li>
+</ul>
+<h2>2. Uygulamanın işleyişi</h2>
+<p>Uyku Pusulası, bebeğinizin uyku, beslenme ve bez kayıtlarını tutan bir günlük uygulamasıdır. <strong>Sunucu, kullanıcı hesabı ve bulut yedekleme yoktur.</strong> Tüm veriler yalnızca telefonunuzda (cihaz içinde) saklanır. Uygulama bebek, günlük ve sağlık verilerinizi hiçbir sunucuya göndermez; reklam ve analitik bileşeni içermez. Abonelik ödemesi Google Play üzerinden yürür (bkz. bölüm 5).</p>
+<p>Teknik gereklilikler:
+- <strong>Yerel veritabanı:</strong> Kayıtlar cihaz üzerindeki uygulama veri bölmesinde saklanır.
+- <strong>Şifreli yerel yedek (<code>.uyku</code>):</strong> İsterseniz verilerinizi cihazınızda şifreli bir <code>.uyku</code> dosyasına yedekleyebilirsiniz. Dosya, PBKDF2 anahtar türetme ve AES şifreleme ile yalnızca belirlediğiniz şifreyle açılır. Yedek dosyasını siz seçtiğiniz klasöre kaydeder ve paylaşım tamamen sizin kontrolünüzdedir.
+- <strong>Dışa aktarma (CSV, JSON):</strong> Bu dosyalar <strong>şifreli değildir</strong>. Paylaşmadan önce içeriğini kontrol edin.
+- <strong>Şifreli PDF raporları:</strong> Doktora PDF raporları belirlediğiniz en az 8 karakterlik şifreyle cihazda uygulamaya özel <code>.uykupdf</code> biçiminde şifrelenir (PBKDF2 + AES-GCM). Şifre uygulamada saklanmaz; unutulursa rapor açılamaz. Rapor yalnızca uygulama içinde şifre girilerek görüntülenir; görüntüleme sırasında geçici olarak açılan kopya görüntüleyici kapanınca silinir. Düz PDF cihazda kalıcı tutulmaz, paylaşılmaz ve <code>.uyku</code> yedeğine dahil edilmez.
+- <strong>Google Play Billing:</strong> Plus aboneliği Google Play üzerinden satın alınır. Ödeme bilgilerini Google işler; uygulama kart bilgisi görmez ve toplamaz. Abonelik durumu cihazda önbelleğe alınır.</p>
+<h2>3. İşlenen kişisel veriler ve amaçları</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Amaç</th>
+<th>Hukuki sebep (KVKK)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bebek adı, doğum tarihi / tahmini doğum tarihi, cinsiyet, doğum ölçüleri</td>
+<td>Günlük kaydı, yaşa göre uyku penceresi hesabı</td>
+<td>Açık rıza</td>
+</tr>
+<tr>
+<td>Uyku, beslenme, bez kayıtları</td>
+<td>Uygulamanın temel işlevi; trendler ve PDF rapor</td>
+<td>Açık rıza</td>
+</tr>
+<tr>
+<td>Büyüme ölçümleri (kilo, boy, baş çevresi)</td>
+<td>Büyüme günlüğü ve grafiği</td>
+<td>Açık rıza</td>
+</tr>
+<tr>
+<td>Anı albümü fotoğrafları ve profil fotoğrafı</td>
+<td>Albüm ve profil özelliği</td>
+<td>Açık rıza</td>
+</tr>
+<tr>
+<td>Sağlık kayıtları (belirti, ateş, ilaç notu, alerji notu)</td>
+<td>Yalnızca sizin elle girdiğiniz kayıtların saklanması ve gösterilmesi</td>
+<td>Açık rıza (özel nitelikli veri)</td>
+</tr>
+<tr>
+<td>Uygulama tercihleri, PIN kilidi anahtarı (PIN'in kendisi değil), deneme ve abonelik durumu</td>
+<td>Uygulamayı kullanılabilir tutma</td>
+<td>Sözleşmenin ifası</td>
+</tr>
+<tr>
+<td>Şifreli <code>.uyku</code> yedek dosyası</td>
+<td>Verilerinizin cihaz dışı kopyası</td>
+<td>Açık rıza</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sağlık kayıtları için özel kurallar:</strong> Sağlık kaydı özelliği yalnızca siz ekrandaki açık rıza metnini onayladıktan sonra çalışır. Kayıtlar cihazdaki yerel veritabanında ayrı bir tabloda saklanır, rıza kaydınız şifreli yedeğe dahil edilmez ve "Sağlık kaydını kapat ve sil" ile tüm sağlık kayıtları, şifreli PDF raporları ve rızanız silinir. Uygulama tanı koymaz, tedavi veya ilaç/doz önerisi vermez; acil durumda 112'yi arayın.</p>
+<p><strong>Çocukların verileri:</strong> Bebeğe ait veriler, ebeveyn/velisi tarafından (bu uygulamanın kullanıcısı olan yetişkin) girilir. İşlemenin hukuki dayanağı bu yetişkinin açık rızasıdır. Uygulama 13 yaş altı çocuklardan doğrudan veri toplamaz.</p>
+<h2>4. Verilerin saklanması ve silinmesi</h2>
+<ul>
+<li>Verileriniz siz silene veya uygulamayı kaldırana kadar cihazda saklanır. Uygulamanın erişebildiği bir sunucu olmadığından uzak kopya yoktur.</li>
+<li>Silme yolları: "Verileri sıfırla" (tüm kayıtlar ve şifreli PDF raporları), "Sağlık kaydını kapat ve sil" (sağlık kayıtları, rıza ve şifreli PDF raporları), tek kayıt silme, "Raporlarım"dan tek rapor silme, uygulamayı kaldırma (tüm veriler cihazdan gider).</li>
+<li>Sizin oluşturduğunuz <code>.uyku</code>, CSV ve JSON dosyaları sizin dosyalarınızdır; silinmesi sizin kontrolünüzdedir. Şifreli PDF raporları cihazda uygulama verisi içinde tutulur ve yukarıdaki silme yollarıyla kaldırılır.</li>
+<li>Abonelik kayıtları Google Play'de tutulur; silme talepleri Google Play üzerinden yürütülür.</li>
+</ul>
+<h2>5. Aktarım ve üçüncü taraflar</h2>
+<ul>
+<li>Uygulama hiçbir veriyi üçüncü taraflarla paylaşmaz, satmaz ve reklam/analitik amacıyla işlemez.</li>
+<li>Ödeme işlemi: Google Play Billing (Google, ödemeyi işler; uygulama kart verisi görmez). Ödeme verileri Google tarafından yurt dışındaki sunucularda işlenebilir; uygulama diğer verilerinizi yurt dışına aktarmaz.</li>
+<li>Uygulama verilerinizi bir hesaba veya sunucuya bağlamaz; eş senkronu gibi bir özellik yoktur.</li>
+</ul>
+<h2>6. KVKK m.11 haklarınız</h2>
+<p>KVKK'nın 11. maddesi kapsamında veri sorumlusuna başvurarak:
+- Verilerinizin işlenip işlenmediğini öğrenme,
+- İşlenmişse buna ilişkin bilgi talep etme,
+- İşleme amacını öğrenme ve amacına uygun kullanılıp kullanılmadığını sorgulama,
+- Yanlış/eksik verilerin düzeltilmesini isteme,
+- Silinmesini veya yok edilmesini isteme,
+- İşlemenin münhasıran otomatik sistemlerle analizına itiraz etme,
+- Zarara uğramanız hâlinde zararın giderilmesini talep etme</p>
+<p>haklarına sahipsiniz. Başvurularınız için: <a href="mailto:sozkanhasancan@gmail.com">sozkanhasancan@gmail.com</a>.</p>
+<p>Rıza geri çekme: Sağlık kaydı rızanız uygulama içinden ("Sağlık kaydını kapat ve sil") her zaman geri çekilebilir; diğer işlemler için uygulamayı kullanmayı bırakabilir ve verilerinizi "Verileri sıfırla" ile silebilirsiniz.</p>
+<h2>7. Değişiklikler</h2>
+<p>Bu politika, uygulamanın yeni sürümlerinde güncellenebilir. Önemli değişiklikler uygulama içinde ve bu sayfada duyurulur.</p>
+<h2>8. Açık rıza metni (uygulama içi, sağlık kaydı)</h2>
+<p>"Sağlık kaydı yalnızca senin elle girdiğin belirti, ateş, ilaç ve alerji notlarından oluşur. Bu kayıtlar bu cihazda saklanır; şifreli .uyku yedeğine dahildir, rıza kaydı yedeğe girmez. CSV veya JSON olarak dışa aktarırsan dosya şifreli olmaz; paylaşmadan önce dikkat et. Doktora PDF raporları belirlediğin şifreyle şifrelenir, cihazda .uykupdf olarak saklanır ve yalnız uygulama içinde açılır. Uygulama tanı koymaz, tedavi veya ilaç/doz önerisi vermez; acil durumda 112'yi ara. Onay verdiğinde bu kayıtları bu cihazda işlememize izin vermiş olursun. Dilediğin zaman Sağlık kaydını kapat ve sil ile rızanı geri çekip tüm sağlık kayıtlarını ve şifreli PDF raporlarını silebilirsin."</p>
+</article>
+</main>
+</body>
+</html>
